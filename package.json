@@ -1,0 +1,13 @@
+{
+  "name": "country-weather",
+  "version": "1.0.0",
+  "description": "CLI app: enter a country name and get its temperature, latitude and longitude",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "request": "^2.88.2"
+  }
+}
